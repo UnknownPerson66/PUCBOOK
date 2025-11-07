@@ -1,0 +1,44 @@
+# 📦 Dependências
+node_modules/
+
+# ⚙️ Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# 📱 Native (Android/iOS)
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# ⚡ Metro Bundler
+.metro-health-check*
+
+# 🐞 Logs e Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+expo-debug.log
+*.log
+
+# 🧠 Cache de TypeScript
+*.tsbuildinfo
+
+# 🔒 Arquivos de ambiente
+.env
+.env*.local
+*.pem
+
+# 💻 IDEs e Editores
+.vscode/
+.idea/
+
+# 🖥️ Sistema operacional
+.DS_Store
+Thumbs.db

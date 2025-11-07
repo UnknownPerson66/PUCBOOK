@@ -1,0 +1,28 @@
+message: Rede social para troca de dicad conhecimentos e experiências acadêmicas 
+title: PucBook
+authors:
+ - family-names: Mucio Duarte
+    given-names: Brian
+  - family-names: Cambraia Nunes
+    given-names: Erick 
+  - family-names: Negreiros 
+    given-names: Erika
+- family-names: de Sousa e Silva
+    given-names: Douglas Henrique
+- family-names: da Silva Machado 
+    given-names: Luiza Maria
+- family-names: de Souza e Maia
+    given-names: Marcelly Giovanna
+- family-names: Salomé Rocha Silva
+    given-names: Mateus
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Alves de Oliveira
+    given-names: Pedro Felipe
+keywords:
+  - social
+  - estudantes
+  - faculdade
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e4-proj-infra-t4-grupo05_03_2025
+version: 1.0.0
+date-released: 2025-02-03
